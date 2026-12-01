@@ -18,7 +18,13 @@ Anyone with an account can add a DJ set, list the tracks played with their times
 
 ## Screenshots
 
-<!-- Add 3-4 screenshots here: Explore, set detail, track page, artist page -->
+<p>
+  <img src="screenshots/explore.png" width="22%" alt="Home">
+  <img src="screenshots/session_detail.png" width="22%" alt="Session detail">
+  <img src="screenshots/track.png" width="22%" alt="Track page">
+  <img src="screenshots/artist.png" width="22%" alt="Artist page">
+  <img src="screenshots/create_session.png" width="22%" alt="Create Session page">
+</p>
 
 ## Music metadata
 
